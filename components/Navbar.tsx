@@ -8,10 +8,10 @@ import { MotionDiv } from "@/components/motion";
 
 const navItems = [
   { label: "Home", href: "/" },
-  { label: "Services", href: "/services" },
-  { label: "Community", href: "/community" },
-  { label: "Global Expansion", href: "/global" },
-  { label: "Pricing", href: "/pricing" },
+  { label: "For Founders", href: "/#founder-journey" },
+  { label: "For Businesses", href: "/#business-support" },
+  { label: "Funding", href: "/#startup-funding" },
+  { label: "Professionals", href: "/#professional-network" },
   { label: "Resources", href: "/resources" },
   { label: "About", href: "/about" },
 ];
