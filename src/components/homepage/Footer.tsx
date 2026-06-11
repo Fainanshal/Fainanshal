@@ -1,11 +1,43 @@
 import Link from "next/link";
 
 const groups = [
-  { title: "Platform", links: ["Who We Help", "How It Works", "Dashboard", "Countries"] },
-  { title: "Services", links: ["Registration", "Accounting", "Tax", "Compliance"] },
-  { title: "Company", links: ["About", "Contact", "Professionals", "Resources"] },
-  { title: "Legal", links: ["Privacy", "Terms", "Disclaimers", "Security"] },
-];
+  {
+    title: "Platform",
+    links: [
+      ["Who We Help", "/"],
+      ["How It Works", "/"],
+      ["Dashboard", "/"],
+      ["Countries", "/global"],
+    ],
+  },
+  {
+    title: "Services",
+    links: [
+      ["Registration", "/services"],
+      ["Accounting", "/services"],
+      ["Tax", "/services"],
+      ["Compliance", "/services"],
+    ],
+  },
+  {
+    title: "Company",
+    links: [
+      ["About", "/about"],
+      ["Contact", "/contact"],
+      ["Professionals", "/professionals"],
+      ["Resources", "/resources"],
+    ],
+  },
+  {
+    title: "Legal",
+    links: [
+      ["Privacy", "/contact"],
+      ["Terms", "/contact"],
+      ["Disclaimers", "/contact"],
+      ["Security", "/contact"],
+    ],
+  },
+] as const;
 
 export default function Footer() {
   return (
@@ -16,7 +48,8 @@ export default function Footer() {
             Fainanshal
           </Link>
           <p className="mt-4 max-w-sm text-sm leading-6 text-slate-600">
-            Placeholder footer description for the business support platform.
+            Finance, compliance, accounting, funding, and professional support
+            for founders and growing businesses.
           </p>
         </div>
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -24,9 +57,9 @@ export default function Footer() {
             <div key={group.title}>
               <h3 className="text-sm font-semibold text-slate-950">{group.title}</h3>
               <div className="mt-4 grid gap-3">
-                {group.links.map((link) => (
-                  <Link key={link} href="/" className="text-sm text-slate-600 hover:text-[#2952FF]">
-                    {link}
+                {group.links.map(([label, href]) => (
+                  <Link key={label} href={href} className="text-sm text-slate-600 hover:text-[#2952FF]">
+                    {label}
                   </Link>
                 ))}
               </div>

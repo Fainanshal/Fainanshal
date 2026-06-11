@@ -6,6 +6,7 @@ const links = [
   ["Community", "/community"],
   ["Global Expansion", "/global"],
   ["Pricing", "/pricing"],
+  ["Professionals", "/professionals"],
   ["Resources", "/resources"],
   ["About", "/about"],
   ["Contact", "/contact"],

@@ -1,12 +1,36 @@
 import { Calculator, FileCheck2, Landmark, ReceiptText, Scale, TrendingUp } from "lucide-react";
 
 const services = [
-  { title: "Business registration", icon: Landmark },
-  { title: "Accounting", icon: Calculator },
-  { title: "Tax", icon: ReceiptText },
-  { title: "Compliance", icon: FileCheck2 },
-  { title: "Advisory", icon: Scale },
-  { title: "Growth support", icon: TrendingUp },
+  {
+    title: "Business registration",
+    description: "Choose the right entity, prepare documents, and complete setup with expert guidance.",
+    icon: Landmark,
+  },
+  {
+    title: "Accounting",
+    description: "Keep books, reports, reconciliations, and month-end reviews organized from day one.",
+    icon: Calculator,
+  },
+  {
+    title: "Tax",
+    description: "Plan GST, VAT, income tax, and cross-border obligations with verified specialists.",
+    icon: ReceiptText,
+  },
+  {
+    title: "Compliance",
+    description: "Track statutory deadlines, filings, registers, and assurance tasks before they become risks.",
+    icon: FileCheck2,
+  },
+  {
+    title: "Advisory",
+    description: "Get practical support for governance, cash flow, controls, and business decisions.",
+    icon: Scale,
+  },
+  {
+    title: "Growth support",
+    description: "Prepare financials, dashboards, funding documents, and operating plans for scale.",
+    icon: TrendingUp,
+  },
 ];
 
 export default function BusinessSupport() {
@@ -23,7 +47,7 @@ export default function BusinessSupport() {
               <service.icon className="h-6 w-6 text-[#2952FF]" />
               <div>
                 <h3 className="font-semibold text-slate-950">{service.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-slate-600">Placeholder service description and expected outcome.</p>
+                <p className="mt-2 text-sm leading-6 text-slate-600">{service.description}</p>
               </div>
             </article>
           ))}

@@ -105,7 +105,7 @@ export default function Hero() {
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Link
-              href="/contact"
+              href="/professionals"
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#2952FF] px-5 py-3.5 text-sm font-semibold text-white shadow-2xl shadow-blue-600/25 transition hover:-translate-y-0.5 hover:bg-indigo-600"
             >
               Start Your Business Journey

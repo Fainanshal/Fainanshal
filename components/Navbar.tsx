@@ -11,7 +11,7 @@ const navItems = [
   { label: "For Founders", href: "/#founder-journey" },
   { label: "For Businesses", href: "/#business-support" },
   { label: "Funding", href: "/#startup-funding" },
-  { label: "Professionals", href: "/#professional-network" },
+  { label: "Professionals", href: "/professionals" },
   { label: "Resources", href: "/resources" },
   { label: "About", href: "/about" },
 ];
@@ -58,7 +58,7 @@ export default function Navbar() {
             className="inline-flex items-center gap-2 rounded-full bg-[#2952FF] px-5 py-2.5 text-sm font-semibold text-white shadow-xl shadow-blue-600/25 transition hover:-translate-y-0.5 hover:bg-indigo-600"
           >
             <Sparkles className="h-4 w-4" />
-            Get Started
+            Find Professionals
           </Link>
         </div>
 
@@ -99,7 +99,7 @@ export default function Navbar() {
                 href="/contact"
                 className="rounded-full bg-[#2952FF] px-4 py-3 text-center text-sm font-semibold text-white"
               >
-                Get Started
+                Find Professionals
               </Link>
             </div>
           </div>

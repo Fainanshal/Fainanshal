@@ -2,12 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 
 const navItems = [
-  { label: "Who We Help", href: "#who-we-help" },
-  { label: "How It Works", href: "#how-it-works" },
-  { label: "Support", href: "#business-support" },
-  { label: "Funding", href: "#startup-funding" },
-  { label: "Professionals", href: "#professional-network" },
-  { label: "Resources", href: "#resources" },
+  { label: "Home", href: "/" },
+  { label: "For Founders", href: "/#founder-journey" },
+  { label: "For Businesses", href: "/#business-support" },
+  { label: "Funding", href: "/#startup-funding" },
+  { label: "Professionals", href: "/professionals" },
+  { label: "Resources", href: "/resources" },
+  { label: "About", href: "/about" },
 ];
 
 export default function Navbar() {
@@ -38,8 +39,8 @@ export default function Navbar() {
           <Link href="/contact" className="hidden text-sm font-semibold text-slate-700 hover:text-[#2952FF] sm:inline">
             Login
           </Link>
-          <Link href="/contact" className="rounded-lg bg-[#2952FF] px-4 py-2.5 text-sm font-semibold text-white">
-            Get Started
+          <Link href="/professionals" className="rounded-lg bg-[#2952FF] px-4 py-2.5 text-sm font-semibold text-white">
+            Find Professionals
           </Link>
         </div>
       </nav>

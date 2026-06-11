@@ -1,6 +1,23 @@
 import Link from "next/link";
 
-const resources = ["Startup guide", "Compliance checklist", "Funding preparation", "Business templates"];
+const resources = [
+  {
+    title: "Startup guide",
+    summary: "Understand entity setup, registrations, finance workflows, and first compliance steps.",
+  },
+  {
+    title: "Compliance checklist",
+    summary: "Track recurring tax, accounting, statutory, document, and reporting responsibilities.",
+  },
+  {
+    title: "Funding preparation",
+    summary: "Prepare financials, data rooms, projections, and investor-ready business documents.",
+  },
+  {
+    title: "Business templates",
+    summary: "Use practical templates for onboarding, finance operations, documentation, and planning.",
+  },
+];
 
 export default function Resources() {
   return (
@@ -12,9 +29,9 @@ export default function Resources() {
         </div>
         <div className="grid gap-4 md:grid-cols-4">
           {resources.map((resource) => (
-            <article key={resource} className="border border-slate-200 bg-white p-5">
-              <h3 className="text-lg font-semibold text-slate-950">{resource}</h3>
-              <p className="mt-3 text-sm leading-6 text-slate-600">Placeholder resource summary.</p>
+            <article key={resource.title} className="border border-slate-200 bg-white p-5">
+              <h3 className="text-lg font-semibold text-slate-950">{resource.title}</h3>
+              <p className="mt-3 text-sm leading-6 text-slate-600">{resource.summary}</p>
               <Link href="/resources" className="mt-6 inline-flex text-sm font-semibold text-[#2952FF]">
                 View resource
               </Link>
