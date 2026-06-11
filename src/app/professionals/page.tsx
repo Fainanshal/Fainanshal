@@ -79,7 +79,7 @@ function MarketplaceNavbar() {
             Login
           </Link>
           <Link
-            href="/contact"
+            href="/professionals/join"
             className="inline-flex items-center gap-2 rounded-xl bg-[#002BFF] px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-700"
           >
             <Sparkles className="h-4 w-4" />
@@ -87,8 +87,8 @@ function MarketplaceNavbar() {
           </Link>
         </div>
 
-        <Link
-          href="/contact"
+          <Link
+          href="/professionals/join"
           aria-label="Open contact options"
           className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-900 shadow-sm xl:hidden"
         >

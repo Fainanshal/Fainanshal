@@ -11,7 +11,7 @@ export default function ProfessionalCTA() {
             Join India&apos;s Trusted Network of Finance & Compliance Professionals
           </h2>
           <Link
-            href="/contact"
+            href="/professionals/join"
             className="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#002BFF] transition hover:bg-blue-50"
           >
             Join as Professional

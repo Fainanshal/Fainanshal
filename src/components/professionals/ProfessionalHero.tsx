@@ -50,7 +50,7 @@ export default function ProfessionalHero() {
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              href="/contact"
+              href="/professionals/join"
               className="inline-flex w-full items-center justify-center rounded-xl border border-slate-200 bg-white px-6 py-3.5 text-sm font-semibold text-slate-900 shadow-sm transition hover:border-blue-200 hover:text-[#002BFF] sm:w-auto"
             >
               Join as Professional

@@ -2,10 +2,42 @@ import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 
 const footerGroups = [
-  { title: "For Businesses", links: ["Browse Professionals", "Get Matched", "Compliance Support", "Funding Advisory"] },
-  { title: "For Professionals", links: ["Join Network", "Verification", "Professional Dashboard", "Partner Guidelines"] },
-  { title: "Company", links: ["About", "Contact", "Careers", "Trust"] },
-  { title: "Resources", links: ["Guides", "Templates", "Tax Calendar", "Startup Library"] },
+  {
+    title: "For Businesses",
+    links: [
+      ["Browse Professionals", "/professionals"],
+      ["Get Matched", "/contact"],
+      ["Compliance Support", "/services"],
+      ["Funding Advisory", "/services"],
+    ],
+  },
+  {
+    title: "For Professionals",
+    links: [
+      ["Join Network", "/professionals/join"],
+      ["Verification", "/professionals/join"],
+      ["Professional Dashboard", "/professionals/join"],
+      ["Partner Guidelines", "/professionals/join"],
+    ],
+  },
+  {
+    title: "Company",
+    links: [
+      ["About", "/about"],
+      ["Contact", "/contact"],
+      ["Careers", "/contact"],
+      ["Trust", "/about"],
+    ],
+  },
+  {
+    title: "Resources",
+    links: [
+      ["Guides", "/resources"],
+      ["Templates", "/resources"],
+      ["Tax Calendar", "/resources"],
+      ["Startup Library", "/resources"],
+    ],
+  },
 ] as const;
 
 export default function ProfessionalFooter() {
@@ -27,9 +59,9 @@ export default function ProfessionalFooter() {
             <div key={group.title}>
               <h3 className="text-sm font-semibold text-white">{group.title}</h3>
               <div className="mt-4 grid gap-3">
-                {group.links.map((link) => (
-                  <Link key={link} href="/contact" className="text-sm text-slate-300 transition hover:text-white">
-                    {link}
+                {group.links.map(([label, href]) => (
+                  <Link key={label} href={href} className="text-sm text-slate-300 transition hover:text-white">
+                    {label}
                   </Link>
                 ))}
               </div>

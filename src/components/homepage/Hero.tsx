@@ -118,7 +118,7 @@ export default function Hero() {
               I Already Have a Business
             </Link>
             <Link
-              href="/contact"
+              href="/professionals/join"
               className="inline-flex items-center justify-center rounded-lg px-5 py-3.5 text-sm font-semibold text-slate-700 transition hover:text-[#2952FF]"
             >
               Join as Professional
