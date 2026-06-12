@@ -406,7 +406,29 @@ export default function ProfessionalVerification() {
               <div className="mt-5 flex items-start gap-2 rounded-xl bg-blue-50 px-4 py-3 text-sm text-slate-600">
                 <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#002BFF]" />
                 Can&apos;t find your country? Select Other Countries and we&apos;ll guide you.
+                <Link href="/professionals/verify/india" className="ml-auto hidden font-semibold text-[#002BFF] sm:inline">
+                  India requirements
+                </Link>
               </div>
+              {country === "India" ? (
+                <div className="mt-4 flex flex-col gap-3 rounded-xl border border-blue-100 bg-blue-50 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
+                  <div>
+                    <p className="text-sm font-semibold text-slate-950">
+                      India-specific documents are available.
+                    </p>
+                    <p className="mt-1 text-sm text-slate-600">
+                      Continue to PAN, ICAI, COP, education, and work experience uploads.
+                    </p>
+                  </div>
+                  <Link
+                    href="/professionals/verify/india"
+                    className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#002BFF] px-5 py-3 text-sm font-semibold text-white"
+                  >
+                    Continue with India
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </div>
+              ) : null}
             </section>
 
             <section className="mt-8">
