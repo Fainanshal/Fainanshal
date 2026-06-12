@@ -229,11 +229,17 @@ export default function ProfessionalRegistration() {
           </p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <Link
-              href="/professionals"
+              href="/professionals/verify"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#002BFF] px-5 py-3 text-sm font-semibold text-white"
             >
-              Back to Professionals
+              Continue to Verification
               <ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link
+              href="/professionals"
+              className="rounded-xl border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-slate-800"
+            >
+              Back to Marketplace
             </Link>
             <button
               type="button"
@@ -263,6 +269,12 @@ export default function ProfessionalRegistration() {
           </Link>
           <div className="flex items-center gap-3 text-sm">
             <span className="hidden text-slate-600 sm:inline">Already have an account?</span>
+            <Link
+              href="/professionals/verify"
+              className="hidden font-semibold text-[#002BFF] sm:inline"
+            >
+              Continue verification
+            </Link>
             <Link
               href="/contact"
               className="rounded-xl border border-slate-200 bg-white px-4 py-2.5 font-semibold text-[#002BFF] shadow-sm"
@@ -356,6 +368,9 @@ export default function ProfessionalRegistration() {
               <p className="text-xs leading-5 text-slate-500">Our support team is here to help you.</p>
               <Link href="/contact" className="text-sm font-semibold text-[#002BFF]">
                 Contact Support
+              </Link>
+              <Link href="/professionals/verify" className="mt-1 block text-sm font-semibold text-[#002BFF]">
+                Continue Verification
               </Link>
             </div>
           </div>
