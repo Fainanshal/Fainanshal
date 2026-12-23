@@ -1,4 +1,5 @@
 import BusinessSupport from "@/src/components/homepage/BusinessSupport";
+import AnnouncementBar from "@/src/components/homepage/AnnouncementBar";
 import Countries from "@/src/components/homepage/Countries";
 import CTA from "@/src/components/homepage/CTA";
 import DashboardPreview from "@/src/components/homepage/DashboardPreview";
@@ -13,6 +14,7 @@ import WhoWeHelp from "@/src/components/homepage/WhoWeHelp";
 export default function Home() {
   return (
     <main>
+      <AnnouncementBar />
       <Hero />
       <WhoWeHelp />
       <HowItWorks />
